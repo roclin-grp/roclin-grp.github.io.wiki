@@ -3,7 +3,7 @@ The layout of the page currently captures the first and last thing I'd like peop
 This illustration would provide bullet points describing the unique advantage of our approach and our products without spilling special sauce.
 
 
-## Knowledge Sphere### 
+## Knowledge Sphere
 
 
 ### Single Portal to bring the Web Together
